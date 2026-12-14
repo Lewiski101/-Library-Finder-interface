@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Production build & TS cache
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Environment & local config
+.env
+.env.local
+.env.*.local
+
+# OS & logs
+.DS_Store
+*.log
+npm-debug.log*
