@@ -8,18 +8,32 @@
 
 ---
 
+## Group Members
+
+| # | Student Full Name | Admission Number |
+| :-: | :--- | :--- |
+| 1 | **Lewis Okoth** | `CIT-227-043/2024` |
+| 2 | **Cheruiyot Emmanuel** | `CIT-227-048/2024` |
+| 3 | **Emilio Cheruiyot** | `CIT-227-049/2024` |
+| 4 | **Brian Sakwa** | `CIT-227-074/2024` |
+| 5 | **Michael Ochieng'** | `CIT-227-033/2024` |
+| 6 | **Moses Leleito** | `CIT-227-073/2024` |
+
+---
+
 ## Table of Contents
-1. [How StudySpot Works (Screen & Flow Walkthrough)](#how-studyspot-works-screen--flow-walkthrough)
-2. [CSE 2312 HCI Marking Points & Principles Matrix](#cse-2312-hci-marking-points--principles-matrix)
+1. [Group Members](#group-members)
+2. [How StudySpot Works (Screen & Flow Walkthrough)](#how-studyspot-works-screen--flow-walkthrough)
+3. [CSE 2312 HCI Marking Points & Principles Matrix](#cse-2312-hci-marking-points--principles-matrix)
    - [Gestalt Principles (Lectures 1 & 5)](#1-gestalt-principles-lectures-1--5)
    - [Nielsen's Usability Heuristics (Lecture 2)](#2-nielsens-usability-heuristics-lecture-2)
    - [Shneiderman's Eight Golden Rules (Lecture 2)](#3-shneidermans-eight-golden-rules-lecture-2)
    - [Wickens' Display Design & Cognitive Psychology (Lectures 1 & 6)](#4-wickens-display-design--cognitive-psychology-lectures-1--6)
    - [WCAG 2.2 POUR, Accessibility, Inclusive Design & Assistive Tech (Lectures 2 & 7)](#5-wcag-22-pour-accessibility-inclusive-design--assistive-tech-lectures-2--7)
    - [Information Architecture, Navigation & Cross-Platform Design (Lectures 2 & 5)](#6-information-architecture-navigation--cross-platform-design-lectures-2--5)
-3. [5-Minute Presentation Demo & Usability Test Scenarios](#5-minute-presentation-demo--usability-test-scenarios)
-4. [Tech Stack & Project Structure](#tech-stack--project-structure)
-5. [Running Locally](#running-locally)
+4. [5-Minute Presentation Demo & Usability Test Scenarios](#5-minute-presentation-demo--usability-test-scenarios)
+5. [Tech Stack & Project Structure](#tech-stack--project-structure)
+6. [Running Locally](#running-locally)
 
 ---
 
